@@ -1,0 +1,9 @@
+# Labor
+
+What will my work bring in this year?
+
+Job after job, by the hour or by the piece, with overtime and the gaps between jobs.
+
+- Not open yet. A person can ask for it at https://labor.yearyield.dev/ and get an email when it opens.
+- Every industry: https://yearyield.dev/llms.txt
+- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
